@@ -40,3 +40,6 @@ infra/.terraform/
 infra/*.tfstate
 infra/*.tfstate.backup
 infra/.terraform.lock.hcl
+
+# Claude Code
+CLAUDE.local.md
