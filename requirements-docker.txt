@@ -1,0 +1,4 @@
+# Solo lo que necesitan los pipelines dentro del contenedor.
+# delta-spark 4.1.x va con pyspark 4.1.x: subir las dos versiones a la vez.
+pyspark==4.1.1
+delta-spark==4.1.0

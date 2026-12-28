@@ -1,0 +1,10 @@
+# Lista blanca: se ignora todo salvo lo que la imagen necesita.
+# Así data/ y .env nunca pueden acabar dentro por descuido.
+*
+!requirements-docker.txt
+!pipelines/
+
+pipelines/tests/
+pipelines/spark-warehouse/
+**/__pycache__/
+**/*.pyc
